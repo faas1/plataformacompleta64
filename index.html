@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ExecutiveAI Pro - Assistente Inteligente Premium</title>
+    <meta name="description" content="Sistema de login premium para plataforma de gerenciamento de assistente IA empresarial" />
+    <meta name="author" content="ExecutiveAI Pro" />
+
+    <meta property="og:title" content="ExecutiveAI Pro - Assistente Inteligente Premium" />
+    <meta property="og:description" content="Plataforma premium de gerenciamento de assistente IA para empresas" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@lovable_dev" />
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#1a202c">
+    
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Nexus AI">
+    <link rel="apple-touch-icon" href="/icons/icon-192x192.png">
+    
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/icons/icon-192x192.png">
+    
+    <style>
+      #installButton {
+        display: none;
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: linear-gradient(135deg, #d4af37 0%, #f4d03f 100%);
+        color: #1a202c;
+        border: none;
+        padding: 15px 30px;
+        border-radius: 50px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+        z-index: 1000;
+        transition: all 0.3s ease;
+      }
+      
+      #installButton:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(212, 175, 55, 0.6);
+      }
+      
+      #installButton:active {
+        transform: translateY(0);
+      }
+      
+      #installButton::before {
+        content: "📱 ";
+        margin-right: 8px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    
+    <button id="installButton" onclick="installApp()">
+      Instalar Aplicativo
+    </button>
+    
+    <script type="module" src="/src/main.tsx"></script>
+    <script src="/install-pwa.js"></script>
+  </body>
+</html>
